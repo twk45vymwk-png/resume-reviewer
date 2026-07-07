@@ -1,10 +1,10 @@
 #app.py
 
-import streamlit as st
-from utils import extract_text_from_pdf
-from analyzer import analyze_resume
+import streamlit as st #import the Streamlit library and named it 'st'
+from utils import extract_text_from_pdf #import extract_text_from_pdf func from utils.py
+from analyzer import analyze_resume #import analyze_resume from analyzer.py
 
-st.set_page_config(page_title="Resume Reviewer", page_icon="📄")
+# st.set_page_config(page_title="Resume Reviewer", page_icon="📄") #set_page_config is the fixed code from Streamlit
 
 st.title("📄 AI Resume Reviewer")
 st.write("Upload your resume and paste the job description to get a match score and suggestions.")
